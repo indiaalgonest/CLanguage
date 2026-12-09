@@ -1,0 +1,3 @@
+D:/CLanguage2026/code/section18/lecture6/student_project/build/CMakeFiles/program.dir
+D:/CLanguage2026/code/section18/lecture6/student_project/build/CMakeFiles/ALL_BUILD.dir
+D:/CLanguage2026/code/section18/lecture6/student_project/build/CMakeFiles/ZERO_CHECK.dir
